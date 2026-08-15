@@ -1,0 +1,6 @@
+{
+  "name": "Generador de Horarios Escolares BMR",
+  "description": "Generador y optimizador automatizado de horarios escolares para docentes, materias y grupos del Bachillerato Militarizado Reynosa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
